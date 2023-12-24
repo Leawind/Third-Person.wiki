@@ -1,6 +1,28 @@
-# Leawind的第三人称 Leawind's Third Person 
+# Leawind的第三人称 Leawind's Third Person
 
 这个模组提供了改进的第三人称视角。
+
+![Fly](https://github.com/LEAWIND/Images/blob/main/repository/Third-Person-Perspective/fly.gif?raw=true)
+
+## 可用版本
+
+表格元素表示本模组目前在该mc版本和模组加载器下的最高版本号
+
+|        | Forge | Fabric |
+| ------ | ----- | ------ |
+| 1.20.4 |       |        |
+| 1.20.3 |       |        |
+| 1.20.2 | 1.0.1 |        |
+| 1.20.1 | 1.0.1 |        |
+| 1.20   | 1.0.0 |        |
+| 1.19.x |       |        |
+| 1.18.x |       |        |
+| 1.17.x |       |        |
+| 1.16.x |       |        |
+| 1.12.x |       |        |
+| 1.9.x  |       |        |
+| 1.8.x  |       |        |
+| 1.7.x  |       |        |
 
 ## 链接
 
