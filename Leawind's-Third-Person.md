@@ -4,6 +4,12 @@
 
 ![Fly](https://github.com/LEAWIND/Images/blob/main/repository/Third-Person-Perspective/fly.gif?raw=true)
 
+---
+> **注意**：如果你安装了 Optifine，请关闭以下选项，否则第三人称时转动视角可能会不流畅。
+> 
+> 选项/视频设置/性能/快速运算
+---
+
 ## 可用版本
 
 表格元素表示本模组目前在该mc版本和模组加载器下的最高版本号
