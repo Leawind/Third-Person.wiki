@@ -40,7 +40,7 @@
 ## 链接
 
 * [Github](https://github.com/LEAWIND/Third-Person)
-* [Bilili](https://www.bilibili.com/video/BV1Fg4y1R7ow)
+* [Bilibili](https://www.bilibili.com/video/BV1Fg4y1R7ow)
 * [mcmod](https://www.mcmod.cn/class/12699.html)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leawind-third-person)
 * [爱发电 afdian](https://afdian.net/a/Leawind)
