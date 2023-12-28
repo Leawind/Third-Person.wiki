@@ -30,6 +30,13 @@
 | 1.8.x  |                  |                  |
 | 1.7.x  |                  |                  |
 
+## 依赖
+
+| 名称         | 用途               | Modrinth                                       | CurseForge                                                         | Github                                               |
+| ------------ | ------------------ | ---------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
+| Architectury | 提供跨加载器API    | [🔗](https://modrinth.com/mod/architectury-api) | [🔗](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [🔗](https://github.com/architectury)                 |
+| YACL         | 生成游戏内配置屏幕 | [🔗](https://modrinth.com/mod/yacl)             | [🔗](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [🔗](https://github.com/isXander/YetAnotherConfigLib) |
+
 ## 链接
 
 * [Github](https://github.com/LEAWIND/Third-Person)
