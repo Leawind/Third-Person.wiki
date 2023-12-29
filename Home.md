@@ -4,10 +4,16 @@
 
 ![Fly](https://github.com/LEAWIND/Images/blob/main/repository/Third-Person-Perspective/fly.gif?raw=true)
 
+## 特性
+
+现在按 F5 将在第一人称视角/第三人称视角间切换。
+在第三人称视角下，按CapsLock可切换左右，按住CapsLock可以切换到居中模式。
+按住Z时，移动鼠标可以调整相机偏移（玩家在屏幕上的位置），使用鼠标滚轮可以调整相机到玩家的距离。
+
 ---
 > **注意**：如果你安装了 Optifine，请关闭以下选项，否则第三人称时转动视角可能会不流畅。
 > 
-> 选项/视频设置/性能/快速运算
+> 选项 / 视频设置 / 性能 / 快速运算
 ---
 
 ## 可用版本
@@ -21,7 +27,7 @@
 | 1.20.2 | 1.0.1            |                  |
 | 1.20.1 | 1.0.1            |                  |
 | 1.20   | 1.0.0            |                  |
-| 1.19.4 | 2.0.0-snapshot.3 | 2.0.0-snapshot.3 |
+| 1.19.4 | 2.0.0-snapshot.4 | 2.0.0-snapshot.4 |
 | 1.18.x |                  |                  |
 | 1.17.x |                  |                  |
 | 1.16.x |                  |                  |
@@ -40,12 +46,7 @@
 ## 链接
 
 * [Github](https://github.com/LEAWIND/Third-Person)
-* [Bilibili](https://www.bilibili.com/video/BV1Fg4y1R7ow)
-* [mcmod](https://www.mcmod.cn/class/12699.html)
+* [作者的Bilibili账号](https://space.bilibili.com/314412977)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leawind-third-person)
+* [MC百科 mcmod](https://www.mcmod.cn/class/12699.html)
 * [爱发电 afdian](https://afdian.net/a/Leawind)
-
-## 其他链接
-
-* [Youtube - Top 10 Minecraft Mods (1.20.2) - 2023](https://www.youtube.com/watch?v=hBpVYqfyeNM&t=57s)
-* [Youtube - 26 New Minecraft Mods You Need To Know! (1.20.1, 1.20.2)](https://www.youtube.com/watch?v=m872UIPrD-A)
