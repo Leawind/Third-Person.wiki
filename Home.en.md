@@ -2,6 +2,8 @@
 
 This mod provides an enhanced third-person perspective in Minecraft.
 
+> This is a client-only mod, no effect on server side.
+
 ![Fly](https://github.com/LEAWIND/Images/blob/main/repository/Third-Person-Perspective/fly.gif?raw=true)
 
 ## Features
@@ -11,9 +13,9 @@ In third-person view, pressing CapsLock switches between left and right, and hol
 While holding Z, moving the mouse adjusts camera offset (player's position on the screen), and using the mouse scroll wheel adjusts the camera distance to the player.
 
 ---
-> **Note**: If you have Optifine installed, please disable the following option to ensure smooth camera movement in third-person.
+> <span style=color:#f00>**Note**: If you have Optifine installed, please disable the following option to ensure smooth camera movement in third-person.</span>
 > 
-> Options / Video Settings / Performance / Fast Math
+> <span style=color:#f00>Options / Video Settings / Performance / Fast Math</span>
 ---
 
 ## Available Versions
