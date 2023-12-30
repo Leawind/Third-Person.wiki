@@ -1,4 +1,7 @@
-[简体中文](./Home) | [English](./Home.en)
+
+| [简体中文](./Home)   |
+| -------------------- |
+| [English](./Home.en) |
 
 # Leawind's Third Person
 
@@ -20,23 +23,12 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 > <span style=color:#f00>Options / Video Settings / Performance / Fast Math</span>
 ---
 
-## Available Versions
-
-Table elements represent the current highest version number of the mod under that Minecraft version and mod loader.
-
-|        | Forge | Fabric |
-| ------ | ----- | ------ |
-| 1.20.2 | 1.0.1 |        |
-| 1.20.1 | 1.0.1 |        |
-| 1.20   | 1.0.0 |        |
-| 1.19.4 | 2.0.0 | 2.0.0  |
-
 ## Dependencies
 
-| Name         | Purpose            | Modrinth                                       | CurseForge                                                         | Github                                               |
-| ------------ | ------------------ | ---------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
-| Architectury | Provides API       | [🔗](https://modrinth.com/mod/architectury-api) | [🔗](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [🔗](https://github.com/architectury)                 |
-| YACL         | Generates configs   | [🔗](https://modrinth.com/mod/yacl)             | [🔗](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [🔗](https://github.com/isXander/YetAnotherConfigLib) |
+| Name         | Purpose           | Modrinth                                       | CurseForge                                                         | Github                                               |
+| ------------ | ----------------- | ---------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
+| Architectury | Provides API      | [🔗](https://modrinth.com/mod/architectury-api) | [🔗](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [🔗](https://github.com/architectury)                 |
+| YACL         | Generates configs | [🔗](https://modrinth.com/mod/yacl)             | [🔗](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [🔗](https://github.com/isXander/YetAnotherConfigLib) |
 
 ## Links
 
@@ -44,5 +36,19 @@ Table elements represent the current highest version number of the mod under tha
 * [Author's Bilibili Account](https://space.bilibili.com/314412977)
 * [Modrinth](https://modrinth.com/mod/leawind-third-person)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leawind-third-person)
-* [MC Wiki (mcmod)](https://www.mcmod.cn/class/12699.html)
+* [mcmod](https://www.mcmod.cn/class/12699.html)
 * [Afdian (Donation Page)](https://afdian.net/a/Leawind)
+
+## FAQ
+
+### Why is the latest version 1.19.4, instead of 1.20+ ?
+
+Because the api of the dependencies on 1.20.x are not stable yet.
+
+I don't want to waste too much time dealing with unstable APIs.
+
+I want to focus on improving the core features of my mod.
+
+### Port to 1.18.2/1.16.5/1.12.2/1.8 ... ?
+
+I plan to port this mod to older versions of Minecraft once it reaches a sufficient level of refinement.
