@@ -1,3 +1,5 @@
+[简体中文](./Home) | [English](./Home.en)
+
 # Leawind's Third Person
 
 This mod provides an enhanced third-person perspective in Minecraft.

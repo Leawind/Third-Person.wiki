@@ -1,3 +1,5 @@
+[简体中文](./Home) | [English](./Home.en)
+
 # Leawind的第三人称 Leawind's Third Person
 
 这个模组提供了改进的第三人称视角。
