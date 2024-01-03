@@ -22,10 +22,11 @@
 
 ## 依赖
 
-| 名称         | 用途               | Modrinth                                       | CurseForge                                                         | Github                                               |
-| ------------ | ------------------ | ---------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
-| Architectury | 提供跨加载器API    | [🔗](https://modrinth.com/mod/architectury-api) | [🔗](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [🔗](https://github.com/architectury)                 |
-| YACL         | 生成游戏内配置屏幕 | [🔗](https://modrinth.com/mod/yacl)             | [🔗](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [🔗](https://github.com/isXander/YetAnotherConfigLib) |
+| 名称             | 类型 | Modrinth                                          | CurseForge                                                            | Github                                                  |
+| ---------------- | ---- | ------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------- |
+| Architectury-api | 必须 | [链接](https://modrinth.com/mod/architectury-api) | [链接](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [链接](https://github.com/architectury)                 |
+| YACL             | 必须 | [链接](https://modrinth.com/mod/yacl)             | [链接](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [链接](https://github.com/isXander/YetAnotherConfigLib) |
+| ModMenu          | 可选 | [链接](https://modrinth.com/mod/modmenu)          |                                                                       | [链接](https://github.com/TerraformersMC/ModMenu)       |
 
 ## 链接
 * [Github](https://github.com/LEAWIND/Third-Person)

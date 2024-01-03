@@ -25,10 +25,11 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 
 ## Dependencies
 
-| Name         | Purpose           | Modrinth                                       | CurseForge                                                         | Github                                               |
-| ------------ | ----------------- | ---------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
-| Architectury | Provides API      | [🔗](https://modrinth.com/mod/architectury-api) | [🔗](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [🔗](https://github.com/architectury)                 |
-| YACL         | Generates configs | [🔗](https://modrinth.com/mod/yacl)             | [🔗](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [🔗](https://github.com/isXander/YetAnotherConfigLib) |
+| Name             | Type     | Modrinth                                          | CurseForge                                                            | Github                                                  |
+| ---------------- | -------- | ------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------- |
+| Architectury-api | Required | [link](https://modrinth.com/mod/architectury-api) | [link](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [link](https://github.com/architectury)                 |
+| YACL             | Required | [link](https://modrinth.com/mod/yacl)             | [link](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [link](https://github.com/isXander/YetAnotherConfigLib) |
+| ModMenu          | Optional | [link](https://modrinth.com/mod/modmenu)          |                                                                       | [link](https://github.com/TerraformersMC/ModMenu)       |
 
 ## Links
 
