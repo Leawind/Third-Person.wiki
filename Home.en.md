@@ -7,7 +7,7 @@
 
 This mod provides an improved third-person perspective.
 
-> This is a client-side mod and does not affect the server.
+> This is a client-side mod.
 
 ![Fly](https://github.com/LEAWIND/Images/blob/main/repository/Third-Person-Perspective/fly.gif?raw=true)
 
