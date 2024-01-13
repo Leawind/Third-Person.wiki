@@ -42,14 +42,6 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 
 ## FAQ
 
-### Why is the latest version 1.19.4, instead of 1.20+ ?
-
-Because the api of the dependencies on 1.20.x are not stable yet.
-
-I don't want to waste too much time dealing with unstable APIs.
-
-I want to focus on improving the core features of my mod.
-
-### Port to 1.18.2/1.16.5/1.12.2/1.8 ... ?
+### Update to 1.20+ / Backport to 1.18.2/1.16.5/1.12.2/1.8 ... ?
 
 I plan to port this mod to older versions of Minecraft once it reaches a sufficient level of refinement.
