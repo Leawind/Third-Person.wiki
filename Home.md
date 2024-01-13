@@ -22,12 +22,17 @@
 ---
 
 ## 链接
+
 * [Github](https://github.com/LEAWIND/Third-Person)
-* [作者的Bilibili账号](https://space.bilibili.com/314412977)
 * [Modrinth](https://modrinth.com/mod/leawind-third-person)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leawind-third-person)
 * [mcmod](https://www.mcmod.cn/class/12699.html)
 * [爱发电 afdian](https://afdian.net/a/Leawind)
+* [作者的Bilibili账号](https://space.bilibili.com/314412977)
+
+## 下载
+
+可以在 Modrinth 或 CurseForge 平台上下载，也可以在本项目的 [release](/LEAWIND/ThirdPerson/releases) 页面中手动下载。
 
 ## 常见问题
 

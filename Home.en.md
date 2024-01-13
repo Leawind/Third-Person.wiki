@@ -26,11 +26,11 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 ## Links
 
 * [Github](https://github.com/LEAWIND/Third-Person)
-* [Author's Bilibili Account](https://space.bilibili.com/314412977)
 * [Modrinth](https://modrinth.com/mod/leawind-third-person)
 * [CurseForge](https://www.curseforge.com/minecraft/mc-mods/leawind-third-person)
 * [mcmod](https://www.mcmod.cn/class/12699.html)
 * [Afdian (Donation Page)](https://afdian.net/a/Leawind)
+* [Author's Bilibili Account](https://space.bilibili.com/314412977)
 
 ## FAQ
 
