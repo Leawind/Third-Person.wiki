@@ -1,7 +1,7 @@
 
-| [简体中文](./Home)   |
-| -------------------- |
-| [English](./Home.en) |
+| [简体中文](/LEAWIND/Third-Person/wiki/Home)   |
+| --------------------------------------------- |
+| [English](/LEAWIND/Third-Person/wiki/Home.en) |
 
 # Leawind的第三人称
 
@@ -32,7 +32,7 @@
 
 ## 下载
 
-可以在 Modrinth 或 CurseForge 平台上下载，也可以在本项目的 [release](/LEAWIND/ThirdPerson/releases) 页面中手动下载。
+可以在 Modrinth 或 CurseForge 平台上下载，也可以在本仓库的 [release](/LEAWIND/Third-Person/releases) 页面中手动下载。
 
 ## 常见问题
 

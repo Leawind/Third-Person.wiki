@@ -1,7 +1,7 @@
 
-| [简体中文](./Home)   |
-| -------------------- |
-| [English](./Home.en) |
+| [简体中文](/LEAWIND/Third-Person/wiki/Home)   |
+| --------------------------------------------- |
+| [English](/LEAWIND/Third-Person/wiki/Home.en) |
 
 # Leawind's Third Person
 
@@ -31,6 +31,10 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 * [mcmod](https://www.mcmod.cn/class/12699.html)
 * [Afdian (Donation Page)](https://afdian.net/a/Leawind)
 * [Author's Bilibili Account](https://space.bilibili.com/314412977)
+
+## Download
+
+You can download this mod from platform like Modrinth or CurseForge. Also you can manually download from the [release page](/LEAWIND/Third-Person/releases) of this repository.
 
 ## FAQ
 
