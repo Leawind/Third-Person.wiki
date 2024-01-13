@@ -23,14 +23,6 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 > <span style=color:#f00>Options / Video Settings / Performance / Fast Math</span>
 ---
 
-## Dependencies
-
-| Name             | Type     | Modrinth                                          | CurseForge                                                            | Github                                                  |
-| ---------------- | -------- | ------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------- |
-| Architectury-api | Required | [link](https://modrinth.com/mod/architectury-api) | [link](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [link](https://github.com/architectury)                 |
-| YACL             | Required | [link](https://modrinth.com/mod/yacl)             | [link](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [link](https://github.com/isXander/YetAnotherConfigLib) |
-| ModMenu          | Optional | [link](https://modrinth.com/mod/modmenu)          |                                                                       | [link](https://github.com/TerraformersMC/ModMenu)       |
-
 ## Links
 
 * [Github](https://github.com/LEAWIND/Third-Person)
@@ -44,4 +36,4 @@ While holding Z, moving the mouse adjusts the camera offset (player's position o
 
 ### Update to 1.20+ / Backport to 1.18.2/1.16.5/1.12.2/1.8 ... ?
 
-I plan to port this mod to older versions of Minecraft once it reaches a sufficient level of refinement.
+I plan to port this mod to other versions of Minecraft once it reaches a sufficient level of refinement.

@@ -21,14 +21,6 @@
 > <span style=color:#f00>选项 / 视频设置 / 性能 / 快速运算</span>
 ---
 
-## 依赖
-
-| 名称             | 类型 | Modrinth                                          | CurseForge                                                            | Github                                                  |
-| ---------------- | ---- | ------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------- |
-| Architectury-api | 必须 | [链接](https://modrinth.com/mod/architectury-api) | [链接](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | [链接](https://github.com/architectury)                 |
-| YACL             | 必须 | [链接](https://modrinth.com/mod/yacl)             | [链接](https://www.curseforge.com/minecraft/mc-mods/yacl)             | [链接](https://github.com/isXander/YetAnotherConfigLib) |
-| ModMenu          | 可选 | [链接](https://modrinth.com/mod/modmenu)          |                                                                       | [链接](https://github.com/TerraformersMC/ModMenu)       |
-
 ## 链接
 * [Github](https://github.com/LEAWIND/Third-Person)
 * [作者的Bilibili账号](https://space.bilibili.com/314412977)
