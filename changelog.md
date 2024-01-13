@@ -1,90 +1,90 @@
-# Changelog
+# 更新日志
 
 ## v2.0.2-mc1.19.2
 
-Port to 1.19.2
+移植到 1.19.2
 
-### Features
+### 特性
 
-* Add config: normal/aiming_is_centered
-* Now use Cloth Config API to build config screen for fabric version
+* 添加配置: 正常/瞄准模式下居中
+* Fabric 版本使用 Cloth Config API 构建配置屏幕
 
-### Bug adds
+### 加入Bug
 
-* No config screen for forge version by now, but you can modify config file manually. When trying to open config screen, config file will be reloaded.
+* forge版本暂时没有配置屏幕，但你仍可以手动修改配置文件。当尝试打开配置屏幕时，会自动重新加载配置文件。
 
 ## v2.0.1(1.19.4)
 
-### Features
+### 特性
 
-* Add config: Centered when flying
-* Auto switch to aiming mode when holding some items.
-  * ender_pearl
-  * snowball
-  * egg
-  * splash_potion
-  * lingering_potion
-  * experience_bottle
+* 添加配置: 飞行时自动居中
+* 手持以下物品时自动进入瞄准模式
+  * 末影珍珠
+  * 雪球
+  * 鸡蛋
+  * 喷溅药水
+  * 滞留药水
+  * 附魔之瓶
 
-### Fix bugs
+### 修复bug
 
-* Wrong smooth factor when adjusting camera
-* Can only swim forward
-* Flashes when camera is close to player
+* 调整相机时平滑系数错误
+* 只能向前游泳
+* 相机靠近玩家时画面闪烁
 
 ## v2.0.1-beta.4-mc1.19.4
 
-### Features
+### 特性
 
-* Add config: Enable auto rotate when interecting. #4
-* Add config: How to rotate when interecting. #26
+* 添加配置：交互时自动转身 #4
+* 添加配置：交互时转身方式 #26
 
-### Fix bugs
+### 修复bug
 
-* Camera is still moving when game paused
+* 游戏暂停时相机仍在移动
 
 ## v2.0.1-beta.3-mc1.19.4
 
-### Features
+### 特性
 
-* Add key: toggle mod enable
-* Add config: Turn player with to camera when enter FP
-* Add config: smooth factors about adjusting camera
-* Now you can set smooth factor in range of [0, 1]
+* 添加按键：切换模组是否启用
+* 添加配置: 进入第一人称时玩家是否转向相机朝向
+* 添加配置: 调节相机时的平滑系数
+* 现在可以在 [0,1] 范围内调整平滑系数了
 
-### Fix bugs
+### 修复bug
 
-* Camera choppiness when moving (again)
+* 相机颤动（再次修复）
 
-### Hide bugs
+### 藏匿bug
 
-* swimming to directions other than forward
+* 游泳时仅朝前方
 
 ## v2.0.1-beta.2-mc1.19.4
 
-### Add features
+### 特性
 
-* add config: lock pitch angle of camera
-* Let player invible when camera close enough to player
+* 添加配置: 锁定相机俯仰角
+* 当相机离玩家足够近时，让玩家变得不可见
 
-### Fix bugs
+### 修复bug
 
-* camera choppiness when moving
+* 玩家移动时相机颤动
 
 ## v2.0.0-mc1.19.4
 
-### Add features
-* Use [Architectury](https://github.com/architectury/architectury-api)
-* Use [YACL](https://github.com/isXander/YetAnotherConfigLib) to generate config screen
-* Add [Modmenu](https://github.com/TerraformersMC/ModMenu) support for fabric version
-* Add key binding to open config screen
-* Ignore tall grass similar blocks when aiming
-* Use dedicated smooth factor when flying with elytra
-* Add config: disable auto rotate when moving #22
-* Add config: if render crosshair when aiming
-* Add config: if render crosshair when not aiming
+### 特性
+* 使用 [Architectury](https://github.com/architectury/architectury-api)
+* 使用 [YACL](https://github.com/isXander/YetAnotherConfigLib) 生成配置屏幕
+* 为 fabric 版本添加 [Modmenu](https://github.com/TerraformersMC/ModMenu) 支持
+* 添加打开配置屏幕的按键
+* 瞄准时忽略类似高草丛的方块
+* 使用鞘翅飞行时使用单独的平滑系数
+* 添加配置：移动时不自动转向 #22
+* 添加配置：瞄准时是否显示准星
+* 添加配置：未瞄准时是否显示准星
 
-### Fix bugs
+### 修复bug
 
-* Can only run forward #20
-* Camera go through wall
+* 只能向前方奔跑 #20
+* 相机穿墙
