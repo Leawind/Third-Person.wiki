@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.0.3-mc1.19.2
+
+### Features
+
+* Add Cloth-Config-API support for Forge version
+* Auto rotate body when draw a bow
+* Add config: auto_turn_body_drawing_a_bow
+* Add key: toggle_pitch_lock
+
+### Bug fix
+
+* Can't pick entity in certain case
+* Config is saved on dedicated server
+* Config option lost in screen: render_crosshair_when_aiming
+
 ## v2.0.2-mc1.19.2
 
 Port to 1.19.2
