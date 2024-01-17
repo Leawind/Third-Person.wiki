@@ -1,5 +1,5 @@
-| [English](/LEAWIND/Third-Person/wiki/Home) | [简体中文](/LEAWIND/Third-Person/wiki/Home-zh) |
-| ------------------------------------------ | ---------------------------------------------- |
+| [English](/LEAWIND/Third-Person/wiki/Home) | [简体中文](/LEAWIND/Third-Person/wiki/Home-zh-CN) |
+| ------------------------------------------ | ------------------------------------------------- |
 
 ---
 
