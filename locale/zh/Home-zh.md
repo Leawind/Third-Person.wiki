@@ -1,8 +1,3 @@
-
-| [简体中文](/LEAWIND/Third-Person/wiki/Home)   |
-| --------------------------------------------- |
-| [English](/LEAWIND/Third-Person/wiki/Home.en) |
-
 # Leawind的第三人称
 
 这个模组提供了改进的第三人称视角。
@@ -29,9 +24,9 @@
 
 
 ---
-> <span style=color:#f00>**注意**：如果你安装了 Optifine，请关闭以下选项，否则第三人称时转动视角可能会不流畅。</span>
+> **注意**：如果你安装了 Optifine，请关闭以下选项，否则第三人称时转动视角可能会不流畅。
 > 
-> <span style=color:#f00>选项 / 视频设置 / 性能 / 快速运算</span>
+> 选项 / 视频设置 / 性能 / 快速运算
 ---
 
 ## 链接
@@ -48,8 +43,3 @@
 
 可以在 Modrinth 或 CurseForge 平台上下载，也可以在本仓库的 [release](/LEAWIND/Third-Person/releases) 页面中手动下载。
 
-## 常见问题
-
-### 更新到1.20+ / 移植到1.18.2/1.16.5/1.12.2/1.8 ... ?
-
-我计划等这个模组足够完善以后再移植到其他版本。

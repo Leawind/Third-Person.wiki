@@ -1,8 +1,3 @@
-
-| [简体中文](/LEAWIND/Third-Person/wiki/Home)   |
-| --------------------------------------------- |
-| [English](/LEAWIND/Third-Person/wiki/Home.en) |
-
 # Leawind's Third Person
 
 This mod provides an improved third-person perspective.
@@ -36,9 +31,3 @@ In third-person view, use CapsLock to switch left and right. Holding CapsLock ca
 ## Download
 
 You can download this mod from platform like Modrinth or CurseForge. Also you can manually download from the [release page](/LEAWIND/Third-Person/releases) of this repository.
-
-## FAQ
-
-### Update to 1.20+ / Backport to 1.18.2/1.16.5/1.12.2/1.8 ... ?
-
-I plan to port this mod to other versions of Minecraft once it reaches a sufficient level of refinement.
