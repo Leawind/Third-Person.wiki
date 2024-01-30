@@ -1,5 +1,23 @@
 # Changelog
 
+## v2.0.4-mc1.19.2
+
+### Features
+
+* Configurable aiming mode checking
+  * add boolean config: Enable Build-in match rules
+  * add string list config: Hand Item Match Rules
+  * add string list config: EUsing Item Matching Rules
+
+### Bug fix
+
+* Player's unsmooth rotation
+* In config screen, flying_smooth_factor option is in wrong tab
+
+### Other
+
+Optimizing and slight refactoring.
+
 ## v2.0.3-mc1.19.2
 
 ### Features
