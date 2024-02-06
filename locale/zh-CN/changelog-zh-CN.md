@@ -1,5 +1,28 @@
 # 更新日志
 
+## v2.0.4-mc1.19.2
+
+### 特性
+
+* 可配置的瞄准规则
+  * 添加布尔类型配置：启用内置匹配规则
+  * 添加字符串列表类型配置：手持物品匹配规则
+  * 添加字符串列表类型配置：使用物品匹配规则
+  * add string list config: Using Item Matching Rules
+
+### 修复Bug
+
+* 玩家的不平滑旋转
+* 配置屏幕中，flying_smooth_factor选项位于错误的标签页
+
+### 添加Bug
+
+* Forge 版本中无法进入世界
+
+### Other
+
+Optimizing and slight refactoring.
+
 ## v2.0.3-mc1.19.2
 
 ### 特性

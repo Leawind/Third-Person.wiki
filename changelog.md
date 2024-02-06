@@ -7,12 +7,16 @@
 * Configurable aiming mode checking
   * add boolean config: Enable Build-in match rules
   * add string list config: Hand Item Match Rules
-  * add string list config: EUsing Item Matching Rules
+  * add string list config: Using Item Matching Rules
 
 ### Bug fix
 
 * Player's unsmooth rotation
 * In config screen, flying_smooth_factor option is in wrong tab
+
+### Bug add
+
+* Unable to join world in forge version
 
 ### Other
 
