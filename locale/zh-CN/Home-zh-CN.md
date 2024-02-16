@@ -1,3 +1,5 @@
+# 新的文档： [https://leawind.github.io/zh-CN/Third-Person/]()
+
 # Leawind的第三人称
 
 这个模组提供了改进的第三人称视角。

@@ -1,3 +1,5 @@
+# New document available: [https://leawind.github.io/en/Third-Person/]()
+
 # Leawind's Third Person
 
 This mod provides an improved third-person perspective.
