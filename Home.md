@@ -1,4 +1,4 @@
-# New document available: [https://leawind.github.io/en/Third-Person/]()
+# New document available: [https://leawind.github.io/en/Third-Person/](https://leawind.github.io/en/Third-Person/)
 
 # Leawind's Third Person
 
