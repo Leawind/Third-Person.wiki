@@ -1,4 +1,4 @@
-# 新的文档： [https://leawind.github.io/zh-CN/Third-Person/](https://leawind.github.io/en/Third-Person/)
+# 新的文档： [https://leawind.github.io/zh-CN/Third-Person/](https://leawind.github.io/zh-CN/Third-Person/)
 
 # Leawind的第三人称
 
